@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A31 Films</title>
+    <meta name="description" content="A31 Films — Professional film and video production.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080808;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.55),
+                    rgba(0, 0, 0, 0.75)
+                ),
+                url("old-picture.jpg") center/cover no-repeat;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 9vw, 7rem);
+            font-weight: 900;
+            letter-spacing: -4px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.35rem);
+            color: #d0d0d0;
+            max-width: 650px;
+            margin: 0 auto 35px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 50px;
+            background: #fff;
+            color: #000;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background: #ddd;
+        }
+
+        /* NAVIGATION */
+        header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 10;
+            padding: 25px 6%;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            opacity: 0.85;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 1;
+        }
+
+        /* SECTION */
+        section {
+            padding: 100px 7%;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 4rem);
+            margin-bottom: 20px;
+        }
+
+        .section-text {
+            max-width: 700px;
+            color: #aaa;
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        /* SERVICES */
+        .services {
+            background: #0d0d0d;
+        }
+
+        .service-grid {
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            padding: 35px;
+            background: #151515;
+            border: 1px solid #252525;
+            border-radius: 18px;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: #555;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .service-card p {
+            color: #999;
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 35px 7%;
+            background: #050505;
+            color: #777;
+            text-align: center;
+            border-top: 1px solid #1d1d1d;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+
+            header {
+                padding: 20px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .hero {
+                min-height: 100svh;
+            }
+
+            .hero h1 {
+                letter-spacing: -2px;
+            }
+
+            section {
+                padding: 70px 20px;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">A31 FILMS</div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>A31 FILMS</h1>
+
+                <p>
+                    Professional film and video production
+                    built around powerful stories and memorable visuals.
+                </p>
+
+                <a href="#services" class="btn">
+                    Explore
+                </a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">Our Story</h2>
+
+            <p class="section-text">
+                A31 Films creates visual experiences with a strong
+                focus on storytelling, creativity and professional
+                production.
+            </p>
+        </section>
+
+        <section class="services" id="services">
+            <h2 class="section-title">What We Do</h2>
+
+            <p class="section-text">
+                From concept to final production, we help bring
+                creative ideas to life.
+            </p>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>Film Production</h3>
+                    <p>
+                        Professional production for cinematic
+                        and creative projects.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Video Production</h3>
+                    <p>
+                        High-quality video content designed
+                        to communicate your story.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Creative Direction</h3>
+                    <p>
+                        Creative concepts and visual direction
+                        from idea to final result.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 A31 Films. All rights reserved.
+    </footer>
+
+</body>
+</html>
